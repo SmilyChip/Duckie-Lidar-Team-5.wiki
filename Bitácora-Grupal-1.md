@@ -6,4 +6,5 @@
 #Viernes 05:#
  Se plantea el desafío personal para Juan Astudillo de ver una temporada de anime por lo menos durante este fin de semana. 
  Se plantea el desafío grupal propuesto por Juan Astudillo, "empezar a reunir conjuntos de puntos generados por el bot en diferentes posiciones, conociendo 
- la distancia de movimiento del robot en linea recta".  
+ la distancia de movimiento del robot en lineal recta".  
+ Para completar el anterior desafío se planea dividir el trabajo donde cada uno está encargado de programar una función.
