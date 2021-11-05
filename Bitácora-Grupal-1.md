@@ -9,3 +9,4 @@
  la distancia de movimiento del robot en lineal recta".  
  Para completar el anterior desafío se planea dividir el trabajo dde cada uno está encargado de programar una función. 
 ![](https://media.discordapp.net/attachments/879562548532346920/906277478077718528/ola.png) 
+https://media.discordapp.net/attachments/879562548532346920/906268437456752700/unknown.png?width=1110&height=670
