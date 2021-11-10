@@ -15,3 +15,6 @@ se trabajará, y planteó un desafío para empezar a familiarizarse con el dicho
  
 ![](https://media.discordapp.net/attachments/879562548532346920/906268437456752700/unknown.png) 
 
+## Miércoles 10:
+Nos reunimos para conversar sobre nuestro avance personal en el desafío planteado por el equipo la semana pasada, Angelo y Martina no han terminado sus partes mientras que Juan si, sin embargo no ha cumplido con la tarea de ver una temporada de anime. Se planea la siguiente reunión para el día viernes para probar las funciones.
+
