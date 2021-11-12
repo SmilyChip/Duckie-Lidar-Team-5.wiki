@@ -1,9 +1,11 @@
 ## Jueves 11:
 
-Juan prueba uniendo las funciones del desafío de la semana pasada de donde se obtuvo el siguiente gráfico, que claramente no coincide con el resultado esperado UnU. 
+Juan prueba uniendo las funciones del desafío de la semana pasada de donde se obtuvo el siguiente gráfico, que claramente no coincide con el resultado esperado, sin embargo, el error ocurre en parte ya que el simulador utilizado no funciona correctamente. 
 
-![](blob:https://web.whatsapp.com/7f184160-fcb1-4bef-82fc-9acdfe1a2a0c) 
+![](https://cdn.discordapp.com/attachments/879562548532346920/908819554493431878/7f184160-fcb1-4bef-82fc-9acdfe1a2a0c.png)
 
 ## Viernes 12:
 
-Nos reunimos con los tutores para una capacitación de odometría con la cuál se 
+Nos reunimos con los tutores para una capacitación de odometría con la cuál se planifica un desafío similar al anterior (construir un mapa en función del movimiento del robot) pero esta vez empleando los nuevos conceptos y funciones presentados (get_position(), get_rotation()).
+Se planifica una nueva reunión para el día miércoles 17 para trabajar de manera conjunta en resolver el nuevo desafío (Juan se plantea el desafío personal de avanzar en lo posible antes de la fecha mencionada).
+(Una vez más Juan falla con la meta de ver una temporada de anime UnU)
