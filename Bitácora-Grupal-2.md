@@ -1,6 +1,6 @@
 ## Jueves 11:
 
-Juan prueba uniendo las funciones del desafío de la semana pasada de donde se obtuvo el siguiente gráfico, que claramente no coincide con el resultado esperado, sin embargo, el error ocurre en parte ya que el simulador utilizado no funciona correctamente. 
+Juan prueba uniendo las funciones del desafío de la semana pasada de donde se obtuvo el gráfico adjuntado, que claramente no coincide con el resultado esperado, sin embargo, el error ocurre en parte ya que el simulador utilizado no funciona correctamente. 
 
 ![](https://cdn.discordapp.com/attachments/879562548532346920/908819554493431878/7f184160-fcb1-4bef-82fc-9acdfe1a2a0c.png)
 
