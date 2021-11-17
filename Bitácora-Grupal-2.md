@@ -15,6 +15,8 @@ Antes de terminar la reunión Juan prueba nuevamente el resultado de unir las fu
 
 ![](https://cdn.discordapp.com/attachments/879562548532346920/908823665255256095/unknown.png)
 
+Se acuerda entre el grupo, que el próximo desafío será lograr la misma misión anterior pero esta vez usando odometría perfecta, es decir usando las nuevas funciones (get_position(),get_rotation), de esta manera el desafío sería hacer un mapa de puntos con las mediciones del lidar y el robot moviéndose una distancia determinada en línea recta, usando odometría perfecta. Se acuerda que el desarrollo de este desafío se hará el miércoles después de clases con el grupo reunido.
+
 ## Miércoles 17:
 
 Nos reunimos según lo acordado para avanzar en el desafío luego del horario de cátedra de la sección, Juan reutilizó las funciones de la semana pasada con lo que terminó el desafío dentro del plazo para la reunión pero tuvo problemas con los ejes al graficar, Angelo se quedó pegado en graficando los puntos y Martina tuvo complicaciones con el avance UnU.
