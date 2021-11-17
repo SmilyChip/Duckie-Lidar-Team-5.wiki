@@ -14,3 +14,9 @@ Se planifica una nueva reunión para el día miércoles 17 para trabajar de mane
 Antes de terminar la reunión Juan prueba nuevamente el resultado de unir las funciones del desafío anterior, sin el error del simulador con lo que se obtuvo el siguiente gráfico:
 
 ![](https://cdn.discordapp.com/attachments/879562548532346920/908823665255256095/unknown.png)
+
+## Miércoles 17:
+
+Nos reunimos según lo acordado para avanzar en el desafío luego del horario de cátedra de la sección, Juan reutilizó las funciones de la semana pasada con lo que terminó el desafío dentro del plazo para la reunión pero tuvo problemas con los ejes al graficar, Angelo se quedó pegado en graficando los puntos y Martina tuvo complicaciones con el avance UnU.
+Se adjunta la medición obtenida por Juan:
+![](https://media.discordapp.net/attachments/879562548532346920/910547484168843284/unknown.png) 
